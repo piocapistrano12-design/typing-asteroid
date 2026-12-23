@@ -39,6 +39,6 @@ npm test
 npm run dist
 ```
 
-`npm run dist` makes the app for the computer you run it on. The game itself is plain HTML, CSS and JavaScript in `game/`. To make a new release, push a tag such as `v1.0.1`, and GitHub builds both apps.
+`npm run dist` makes the app for the computer you run it on. The game itself is plain HTML, CSS and JavaScript in `game/`. To make a new release, raise the version in `package.json`, then run **Build apps** in the Actions tab. GitHub builds both apps and adds them to Releases.
 
 The fonts are Dela Gothic One and Atkinson Hyperlegible, under the SIL Open Font License (see `game/fonts`).
