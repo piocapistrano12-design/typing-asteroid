@@ -1,0 +1,25 @@
+{
+  "name": "typing-asteroid",
+  "productName": "Typing Asteroid",
+  "version": "1.0.0",
+  "description": "A typing game: type the words on falling asteroids to fire your plasma cannon.",
+  "author": "gab",
+  "private": true,
+  "repository": "github:piocapistrano12-design/typing-asteroid",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/content.test.js",
+    "dist": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "44.13.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.piocapistrano12-design.typing-asteroid",
+    "files": ["main.js", "game/**"],
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }], "artifactName": "Typing-Asteroid-Windows.${ext}" },
+    "mac": { "target": [{ "target": "dmg", "arch": ["universal"] }], "artifactName": "Typing-Asteroid-Mac.${ext}", "category": "public.app-category.educational-games", "identity": "-", "hardenedRuntime": false }
+  }
+}

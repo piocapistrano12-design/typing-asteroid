@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Typing Asteroid</title>
+<meta name="claude:search" content="Typing Asteroid is an arcade typing game that teaches touch typing. Asteroids carrying letters, words, numbers and symbols fall toward Earth, and typing them exactly fires a plasma cannon that destroys them. Four difficulties (Easy, Medium, Hard, Insane) with ten levels each unlock in order, with boss asteroids, stars, a finger-guide keyboard, and words-per-minute and accuracy tracking. Illustrated space-poster look, in the style of ZType and typing tutors.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app" data-screen="menu">
+  <div id="stage">
+    <canvas id="cv" aria-hidden="true"></canvas>
+
+    <div id="hud">
+      <div class="where"><b id="h-level"></b><span id="h-name"></span></div>
+      <div class="track"><i id="h-bar"></i><span id="h-left"></span></div>
+      <div id="h-shield" role="img" aria-label="Earth shield"></div>
+      <div class="score"><b id="h-score">0</b><span id="h-combo"></span></div>
+      <button id="b-pause" class="icon" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+    </div>
+    <div id="hint" role="status"></div>
+    <button id="nova" aria-label="Fire Nova"><span><i id="n-bar"></i></span><b>Nova</b><kbd>Enter</kbd></button>
+
+    <section id="menu">
+      <div class="head">
+        <h1>Typing<br>Asteroid</h1>
+        <p id="m-line">Type the word on the asteroid. The cannon does the rest.</p>
+      </div>
+      <claude-share></claude-share>
+      <button id="b-set" class="icon" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+      <div class="dock">
+        <nav id="sectors" aria-label="Difficulty"></nav>
+        <div class="row">
+          <div id="levels" role="group" aria-label="Levels"></div>
+          <div class="go"><div id="m-info"></div><button id="b-play" class="big">Play</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="card" aria-live="polite"></section>
+  </div>
+  <div id="deck"><p id="coach"></p><div id="keys"></div></div>
+</main>
+
+<dialog id="settings">
+  <h2>Settings</h2>
+  <label for="s-sfx">Sound effects<input type="range" id="s-sfx" min="0" max="100"></label>
+  <label for="s-music">Music<input type="range" id="s-music" min="0" max="100"></label>
+  <label for="s-keys" class="tick">Show the finger-guide keyboard<input type="checkbox" id="s-keys"></label>
+  <label for="s-calm" class="tick">Less motion and flashing<input type="checkbox" id="s-calm"></label>
+  <div class="btns"><button id="s-reset" class="plain">Erase my progress</button><button id="s-close" class="big">Done</button></div>
+</dialog>
+
+<script src="js/content.js"></script>
+<script src="js/art.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
