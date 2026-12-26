@@ -36,8 +36,16 @@ kbd{font:600 13px/1 var(--mono);border:1.5px solid currentColor;border-radius:5p
 .head{padding:clamp(18px,4.5vh,52px) max(4vw,18px) 0}
 h1{font:400 clamp(44px,min(9.5vw,14vh),124px)/.92 var(--show);letter-spacing:-.02em;text-shadow:0 .05em 0 color-mix(in srgb,var(--ink) 70%,transparent)}
 .head p{margin-top:16px;font-size:clamp(16px,1.5vw,20px);max-width:23em;font-weight:600;text-shadow:0 1px 8px var(--ink)}
-#b-set{position:absolute;top:clamp(16px,3vh,28px);right:max(3vw,16px)}
-claude-share{position:absolute;top:clamp(18px,3vh,30px);right:calc(max(3vw,16px) + 58px);pointer-events:auto;--claude-background:var(--ink);--claude-color:var(--paper);--claude-radius:12px}
+.top{position:absolute;top:clamp(14px,3vh,28px);right:max(3vw,14px);display:flex;gap:8px;align-items:center}
+.top .plain{background:color-mix(in srgb,var(--ink) 72%,transparent);min-height:46px}
+.top .plain:hover{background:var(--ink)}
+.top .plain span{margin-left:8px;color:#ffd25e}
+.modes{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(12px,2.4vh,22px)}
+.modes button{background:color-mix(in srgb,var(--ink) 78%,transparent);border-radius:12px;padding:9px 16px;text-align:left;min-height:54px;transition:transform .12s,background .12s}
+.modes button:hover{background:var(--ink);transform:translateY(-2px)}
+.modes b{display:block;font:400 17px/1.2 var(--show)}
+.modes span{font-size:14px;font-weight:600;color:var(--dim)}
+claude-share{pointer-events:auto;--claude-background:var(--ink);--claude-color:var(--paper);--claude-radius:12px}
 .dock{background:var(--ink);padding:16px max(4vw,16px) max(18px,env(safe-area-inset-bottom));display:grid;gap:16px}
 #sectors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:-54px}
 .sector{position:relative;height:clamp(92px,15vh,132px);border-radius:14px;overflow:hidden;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 14px;box-shadow:0 0 0 3px var(--ink);transition:transform .16s}
@@ -63,6 +71,9 @@ claude-share{position:absolute;top:clamp(18px,3vh,30px);right:calc(max(3vw,16px)
 .stars svg{width:12px;height:12px;fill:currentColor;opacity:.26}
 .stars svg.on{opacity:1;fill:#ffd25e}
 .lv[aria-pressed=true] .stars svg.on{fill:var(--ink)}
+.go .big{flex:none}
+.touch kbd{display:none!important}
+.panel>.btns:last-child{position:sticky;bottom:-16px;background:var(--ink);padding-block:10px 12px;margin-bottom:-10px}
 .go{display:flex;gap:18px;align-items:center;justify-content:space-between}
 #m-info b{display:block;font-size:18px;font-weight:750;line-height:1.2}
 #m-info span{color:var(--dim);font-size:15px}
@@ -90,10 +101,10 @@ claude-share{position:absolute;top:clamp(18px,3vh,30px);right:calc(max(3vw,16px)
 #nova.ready{background:var(--plasma);color:var(--ink)}
 #nova.ready kbd{display:block}
 #nova.ready span{display:none}
-[data-screen=menu] :is(#hud,#nova,#hint,#card,#deck),[data-screen=card] :is(#menu,#nova,#hint),[data-screen=card].fresh #hud,[data-screen=play] :is(#menu,#card){display:none}
+[data-screen=menu] :is(#hud,#nova,#hint,#card,#deck),[data-screen=card] :is(#menu,#nova,#hint),[data-screen=card].fresh #hud,[data-screen=play] :is(#menu,#card),[data-screen=card].fresh #deck{display:none}
 
 /* brief, pause, result */
-#card{position:absolute;inset:0;display:grid;place-items:center;padding:16px;overflow:auto;background:color-mix(in srgb,var(--ink) 45%,transparent)}
+#card{position:absolute;inset:0;display:grid;place-items:safe center;padding:16px;overflow:auto;background:color-mix(in srgb,var(--ink) 45%,transparent)}
 .panel{background:var(--ink);border-radius:20px;padding:clamp(20px,3.6vh,36px) clamp(20px,4vw,42px);width:min(600px,100%);display:grid;gap:clamp(12px,2.2vh,20px);animation:rise .3s cubic-bezier(.2,.9,.3,1.1)}
 @keyframes rise{from{transform:translateY(24px);opacity:0}}
 .panel .kick{font-weight:700;color:var(--accent);font-size:17px}
@@ -112,6 +123,44 @@ claude-share{position:absolute;top:clamp(18px,3vh,30px);right:calc(max(3vw,16px)
 .stats span{font-size:14px;color:var(--dim)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:4px}
 .btns .big{flex:1 0 auto}
+
+#boost{position:absolute;top:78px;left:50%;transform:translateX(-50%);background:var(--plasma);color:var(--ink);font-weight:750;padding:6px 14px;border-radius:10px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:pre}
+#boost.on{opacity:1}
+[data-screen=menu] #boost,[data-screen=card] #boost{display:none}
+[hidden]{display:none!important}
+.panel.wide{width:min(860px,100%)}
+.stats.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story{color:var(--paper);font-size:19px!important;font-weight:650;line-height:1.35}
+.fresh-kind,.won-badge,.badges>div{display:flex;gap:14px;align-items:center}
+.fresh-kind{background:#ffffff12;border-radius:14px;padding:6px 16px 6px 8px}
+.fresh-kind canvas{width:75px;height:85px;flex:none}
+.fresh-kind b,.won-badge b,.badges b{display:block;font-weight:800}
+.won-badge{background:#ffd25e;color:#2a1c00;border-radius:14px;padding:10px 16px}
+.won-badge svg,.badges svg{width:38px;flex:none;fill:currentColor}
+.won-badge .in{fill:#ffd25e}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.own{display:grid;gap:8px;font-weight:650}
+textarea{width:100%;font:500 16px/1.45 var(--mono);color:var(--paper);background:#ffffff14;border:2px solid #ffffff30;border-radius:12px;padding:10px 12px;resize:vertical;user-select:text;-webkit-user-select:text}
+#own-note:empty{display:none}
+#own-note{color:var(--accent);font-weight:700}
+.skins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.skin{background:#ffffff12;border-radius:16px;padding:6px 10px 12px;display:grid;justify-items:center}
+.skin canvas{width:120px;height:125px;max-width:100%}
+.skin b{font-weight:800}.skin span{font-size:14px;color:var(--dim)}
+.skin:not(:disabled):hover{background:#ffffff24}
+.skin[aria-pressed=true]{box-shadow:0 0 0 3px var(--accent)}.skin[aria-pressed=true] span{color:var(--accent);font-weight:750}
+.skin:disabled canvas{filter:brightness(.25) saturate(.3)}
+figure{margin:0}figcaption{font-weight:700;margin-bottom:8px}
+.chart{width:100%;display:block;overflow:visible}.chart .g{stroke:#ffffff1f}.chart text{fill:var(--dim);font:600 13px var(--text)}
+.chart polyline{fill:none;stroke:var(--plasma);stroke-width:3;stroke-linejoin:round}.chart circle{fill:var(--paper)}
+.heat{display:grid;gap:5px}.heat .kr{justify-content:center}
+.heat i{font:700 16px/1 var(--mono);width:44px;height:38px;border-radius:7px;display:grid;place-items:center;font-style:normal}
+.heat .none{background:#ffffff14;color:var(--dim)}
+.good{background:#5fd0b0;color:#062019}.ok{background:#ffd25e;color:#2a1c00}.hard{background:#ff6b57;color:#2b0500}
+.chip{border-radius:6px;padding:2px 8px;font-size:14px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px 16px}
+.badges>div{opacity:.42}.badges .on{opacity:1}.badges .on svg{fill:#ffd25e}.badges .in{fill:var(--ink)}
+.badges p{font-size:14px;line-height:1.25}
 
 /* keyboard deck */
 #deck{background:var(--ink);padding:8px 12px max(12px,env(safe-area-inset-bottom));display:grid;justify-items:center;gap:7px}
@@ -157,12 +206,22 @@ dialog .btns{margin-top:14px}
   #levels{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
   .lv{height:50px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid4,.skins{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .top .plain{padding:0 12px}.top .plain span{display:none}
+  .head{padding-top:70px}.modes{gap:7px;margin-top:10px}.modes button{padding:7px 11px;min-height:46px}.modes span,.head p{display:none}.modes b{font-size:15px}
+  .heat i{width:auto;flex:1;height:32px}
+  .panel{padding:20px 16px}
   .where i{display:none}
   #h-shield{gap:1px}#h-shield svg{width:17px}
   .score{min-width:66px}.score b{font-size:18px}
 }
+@media(max-width:400px){
+  .score span{display:none}#h-shield svg{width:14px}#hud{gap:8px}.where b{font-size:15px}
+  .modes button{padding:7px 8px}.modes b{font-size:13px}
+}
 @media(max-height:620px) and (min-width:561px){
   .sector{height:74px}#sectors{margin-top:-34px}.lv{height:48px}.dock{gap:10px;padding-block:10px}
-  h1{font-size:clamp(40px,13vh,84px)}.head p{margin-top:8px}
+  .modes span{display:none}.modes button{min-height:44px}
+  h1{font-size:clamp(36px,11vh,72px)}.head p{margin-top:8px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

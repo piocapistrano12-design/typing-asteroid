@@ -31,7 +31,7 @@ for (const s of C.sectors) {
 }
 
 // ---------- Words ----------
-assert(C.words.length >= 1200, 'words: ' + C.words.length);
+assert(C.words.length >= 3500 && new Set(C.words).size === C.words.length, 'words: ' + C.words.length);
 for (const w of C.words) assert(/^[a-z]{3,16}$/.test(w), w);
 
 // ---------- Texts ----------
@@ -95,12 +95,65 @@ const share = weak => { let n = 0; for (let i = 0; i < 1500; i++) n += /z/.test(
 assert(share({ z: 1 }) > share({}) * 1.5);
 
 C.sectors.forEach((s, si) => {
+  const all = new Set();
+  let before = [];
   for (let i = 0; i < 200; i++) {
     const p = C.bossPhrases(si, rng);
+    assert(!p.some(x => before.includes(x)), 'boss repeats ' + s.id);
+    before = p;
+    p.forEach(x => all.add(x));
     assert.strictEqual(p.length, s.levels[9].boss.phrases);
     assert.strictEqual(new Set(p).size, p.length);
     p.forEach(typable);
     if (!i && process.argv.includes('-v')) console.log(p.join(' | '));
   }
+  assert(all.size >= 24, 'boss phrases ' + s.id + all.size);
 });
+// ---------- Practice ----------
+const verbose = process.argv.includes('-v');
+const sets = [['f', 'j'], ['q'], ['x', 'z'], ['e', 'r', 't'], ['X'], ['A', 'B'], ['7'], ['3', '8', '0'], [';'], ['#', '('], ["'"], ['-'], [' '], ['\\'], ['q', 'P', '4', '!'], ['a', 'a', 'é', '', 'ab', null], [], [..."abcdefghijklmnopqrstuvwxyz"]];
+for (const keys of sets) for (const progress of [0, 0.5, 1]) {
+  const recent = [], seen = new Set(), real = keys.filter(k => k && /^[ -~]$/.test(k));
+  let rich = 0;
+  for (let i = 0; i < 120; i++) {
+    const avoid = new Set(recent.slice(-3).map(t => t[0].toLowerCase()));
+    const t = C.practice({ keys, avoid, recent: recent.slice(-8), progress, rng }), at = `practice ${keys} ${progress}: "${t}"`;
+    typable(t);
+    assert(t.length >= 2 && t.length <= 12, at);
+    assert(!avoid.has(t[0].toLowerCase()), 'avoid ' + at);
+    assert(!recent.slice(-8).includes(t), 'recent ' + at);
+    rich += real.some(k => t.includes(k));
+    recent.push(t); seen.add(t);
+  }
+  assert(!real.length || rich >= 114, `practice ${keys} ${progress}: only ${rich}`);
+  assert(seen.size >= 25, `practice variety ${keys} ${progress}: ${seen.size}`);
+  if (verbose) console.log('practice', keys.join(''), progress, rich, seen.size, [...seen].slice(0, 12).join(' | '));
+}
+typable(C.practice());
+typable(C.practice({ keys: ['a'], avoid: new Set('abcdefghijklmnopqrstuvwxyz') }));
+
+// ---------- Minions ----------
+const tiny = [/^[a-z]{3,5}$/, either(lower(3, 5), /^[A-Z][a-z]{2,4}$/, /^\d{3,4}$/, /^[a-z]{3,4}\d$/), /^[A-Za-z0-9:-]{3,5}$/, /^[!-~]{3,5}$/];
+tiny.forEach((rule, si) => {
+  let recent = [];
+  const seen = new Set();
+  for (let i = 0; i < 500; i++) {
+    const avoid = new Set(recent.slice(-4).map(t => t[0].toLowerCase())), t = C.minion(si, { avoid, recent, rng });
+    typable(t);
+    assert(t.length >= 3 && t.length <= 5 && (rule.test ? rule.test(t) : rule(t)), `minion ${si} "${t}"`);
+    assert(!avoid.has(t[0].toLowerCase()) && !recent.includes(t), `minion avoid ${si} "${t}"`);
+    recent = [...recent, t].slice(-8);
+    seen.add(t);
+  }
+  assert(seen.size > 150);
+  if (verbose) console.log('minion', si, [...seen].slice(0, 20).join(' | '));
+});
+typable(C.minion(9));
+
+// ---------- Story ----------
+assert.strictEqual(C.story.length, 4);
+for (const two of [...C.story, C.ending]) {
+  assert.strictEqual(two.length, 2);
+  for (const x of two) { typable(x); assert(/^[A-Z].*[.!]$/.test(x) && x.length < 100, x); }
+}
 console.log('content ok,', C.words.length, 'words');

@@ -177,6 +177,246 @@
     pendulum quicksand rainforest riverbank salamander seaworthy shipwreck shockwave snowboard songwriter southeast
     stagecoach starfighter stronghold sundial tangerine terrarium toothbrush typewriter ultraviolet upstream
     valentine vibration watchtower wheelhouse wintertime workbench wristwatch zeppelin
+
+    also alto area bib blob boil bony brew buoy byte cafe calf cape chef chew chop clam cog coil cone coot cord cork crib crop cuff curd curl dab dale
+    damp deal dear dial dine dip disk doll dome duet duke duo duty dye eel emu fawn feed feel feta firm fizz flax flea foal fry fuzz gas glee golf
+    gong gown grid gull gust gym halo halt hare hash hear hem herd hike hint hoax hoot hose host howl hub hue hull hum hush ibex ibis icy idol inn
+    jeep jest judo jute kale kid kiln kilt knit know lady lark leap leek lobe loon lush lute lynx lyre maid malt mane mast mend mesa mime mold mole
+    mule musk neon newt noun oars oats oboe odd okay okra opal paid pair peek peel peg pier pint plug poet pour puff pulp purr quay rare rind rink
+    roam roe role rook rosy rye sack sage sake sash seam silo soak soar soda sofa solo sort spry stew stir suit swap taco tape tarp taxi tick tidy
+    tofu tray trim trio trot tuba user veil verb vibe wavy waxy wok won wrap yawn yep yolk yurt zany zap zeal zest ziti
+
+    abbey adult again agree ahead aisle algae alike alley allow alone along aloud amigo among ample amuse ankle apply argue aware azure balsa banjo
+    baron basic basil baton bayou beads beard below beret blimp bongo bonus boxer braid brass bravo brisk broth bugle bumpy canal carol carve cello
+    chant cheek chick chirp chive choir chord cider click cloak clown comfy comma conga cough could craft crate crawl creak crepe crest curly dairy
+    dandy dates debut delay derby diary diner dingo ditch ditty doily dolls donut drama dried dryer dusty dwarf easel elite entry essay exist fauna
+    fetch fifty finch fizzy fjord flair flake flask flick flint floss fluid flyer foamy focal foggy folks forty forum foxes friar fried frill furry
+    fuzzy gable gecko genie genre geode giddy given giver glade glory glued gnome goose gravy grill grits groom grove growl grown gruel guava guild
+    guppy gusty haiku handy hatch haven heron hiker hilly hinge hippo hobby hoist holly homey honor hover humid hurry husky hyena icing ideal inbox
+    inlet ivory jazzy jeans jiffy joint juicy kabob kazoo kebab kiosk kitty kiwis knead knoll krill kudos ladle lanky larva lasso latte leafy leash
+    ledge lemur lever lilac liter lodge lofty loose lotus loyal lucid lyric macaw maker manor mayor metro milky mimic mince minus mixer moist molar
+    moped motel muddy munch mural muted nanny nifty nitro noisy nomad nylon oaken oasis occur often okapi opera organ ounce owlet oxbow parka patio
+    patty pecan peony perky pesto piece piles pinto pivot pixel plaid plume plump plush poach poppy pouch print proof prune puffy punch pupil purse
+    quack quail quill quota quote racer rainy raise rally ramen ratio razor relay renew retro reuse rhyme rinse ripen riser rodeo rough round rugby
+    ruins rumba rural rusty salsa salty samba sandy savvy scrub scuba sedan shady shawl shiny shoal shrub shrug sieve sigma signs silky silly since
+    sixty skier skirt skunk slime slimy slope sloth slurp slush smock smoky sniff snout snowy soapy socks solve soupy spade spicy spine split spool
+    steak stick stomp stool stout strum stuck study stuff stump style suede sushi swirl swish syrup tabby taffy tango tasty teddy tempo tenor tepee
+    thing thyme tiara tidal timid titan title tones topaz towel trace trout truly tuner tunic tutor tweed twice twirl unify unite until usher vault
+    venue verse vigor visor vocal voter vowel waltz weigh wharf whirl whisk width witty would woven wrist xenon yearn yeast yield yodel youth yummy
+    zesty
+
+    aboard abroad accent accept access across admire advise aerial affair afford alcove alpaca alpine angler annual anyone appear arcade archer around
+    arrive ascend assist attend auburn author avenue aviary awning babble baboon ballad barley batter bazaar beagle beaker beanie beaten beetle behave
+    behind belong beluga beside billow binder bitter blouse bobcat bonbon bonnet bonsai borrow botany bother bouncy bowtie boxcar boxing breath breezy
+    brunch bubbly buckle budget buffet bumper bundle burger bushel buzzer bygone cabana cackle caddie calmly campus canary candid canine canopy cardio
+    carton cashew casual catnip caviar cellar cement cereal chaise chance change chatty cheesy chilly choice choose choral chrome chunky cicada circus
+    classy client closet cloudy clumsy collar collie colony colors column comedy costly cougar county couple coupon course cowboy cozily cradle creamy
+    credit crispy cruise crunch cuckoo cuddle cuddly cursor curtsy cymbal dahlia dancer dapper debate decade decent deduce deeply define deluxe demand
+    depart depend deputy detect dimple dinghy direct divide diving dollar donate doodle dreamy duffel dugout during dynamo eatery eating echoes eclair
+    eighty elapse elated eleven embark emblem emerge employ enamel encore engage entire eraser errand evolve except excite exhale exotic expand expect
+    export extend eyelid facial fajita fallen feline fennel ferret fiddle fidget figure finale finite fizzle flavor fleece floral fluent fluffy flurry
+    fondue forage forget formal format freely fridge friend frisky froggy frolic frosty fruity frying funnel fusion gaggle galley gallon gander garage
+    gazebo gelato genius gerbil giggle ginger gladly glance glassy glossy goalie golfer gopher graham grassy grater groove groovy grouse growth gutter
+    hairdo hangar hanger happen hardly header health hearth hearty heater heaven herbal herder heroic hiccup hiking hockey holder hooray hotdog hourly
+    hummus hunger hurdle hurrah hyphen icicle iguana impala import income indeed indigo indoor inhale invest invite iodine jackal jaunty jersey jester
+    jockey jogger jostle jovial joyful joyous juggle juicer jumper justly karate kennel keypad kimchi kimono kindly knight latter laurel lavish layout
+    league legume length lentil lichen likely litter locker logger loosen loquat lotion lounge lovely lupine luxury magpie makeup mallet manage manner
+    mantis mantle maraca marker marlin marmot maroon mascot matrix mature medley mellow mental midday midway mighty millet minnow mirage mixing mobile
+    modest morale mortar mousse mumble muscle mussel mutual muzzle mystic nachos native nearly neatly nectar nephew nestle newest nibble ninety noodle
+    normal notion nougat novice nozzle nugget nuzzle oblong occupy ocelot octave olives omelet onward oodles opaque opener option orator ornate osprey
+    outfit outing output oxford oxtail pantry papaya pastel pastry patrol patron paused pebbly pectin permit petite pewter photon phrase picker pickle
+    pickup piglet pigpen pillar pixels pizzas placid plains plaque please plenty plucky plunge plural podium poetic poised police pollen pompom ponder
+    poodle porter postal poster potion pounce praise prance prefer prefix prince profit prompt proper puddle puffin pulley pumice puppet purify purity
+    putter python quaint quarry quench quiche quince quirky quiver quokka racing racket radish radius raffle rafter ramble random ranger rarely rather
+    ravine reader really recall recent recipe recite refill refine refuge refund regain regard reggae relate relief relish remedy remote remove replay
+    resort retail reveal revere review revise revive reward rhythm richly riding robust rookie roster rowing rudder ruffle rugged rumble runway rustic
+    rustle safari safely salary salute savory scenic school screen scribe script scroll scurry search seeker seesaw seldom select senior sequel sequin
+    serene series sesame settle shaggy should shovel shower shrimp siesta simmer simply single sitcom sitter sizzle skater skiing slalom sleepy sleeve
+    sleigh slogan slowly sneeze snooze social softly sonata sonnet soothe sorbet speech speedy sphere sphinx sporty sprint spruce squash squeak squirt
+    stable stanza staple starry stereo sticky stilts stitch strand streak stride string stripe stroll sturdy subtle suburb suffix summon sundae sunken
+    sunlit suntan superb survey swirly swivel syntax tailor tandem tangle target tassel teacup teapot temper tenant thanks thatch theory thirty thread
+    thrill thrive throne tickle timely tinker tinsel tiptoe tissue toffee tomcat tongue toucan trader treaty trendy tricky trifle tripod trivia trowel
+    tryout tubing tulips tumble turnip tuxedo typing typist umpire unfold unlike unlock unveil unwind unwrap upbeat update uphill upland uplift upload
+    upside uptown upward urchin utmost vacant vanish verify vertex victor videos viewer virtue vision visual volume vortex waddle waiter wallet warmer
+    warmly washer watery wealth weasel weekly weight wicker widget wiggle wiggly wintry wobble wobbly wombat wooded woolen woolly worthy wreath wrench
+    writer yearly yippee yonder zebras zenith zephyr zigzag zinnia zodiac
+
+    ability account achieve acrobat actress adapter address advance aerobic already anchovy ancient anemone animate another antique anybody apricot
+    aquatic archery archway arrange arrival article artwork asphalt athlete average aviator avocado awesome axolotl baggage bagpipe balance balcony
+    balloon banquet baroque barrier bassoon bathtub beanbag bedroom bedtime beehive beeswax believe beneath biggest billion biology blender blubber
+    boating bobsled bonfire bookend bouquet bowling boyhood bracket bramble bravery breathe breezes brittle brother brownie burrito cabinet caboose
+    cadence calypso camping canteen capable capital caption capture caravan caraway careful caribou cartoon cascade cashier catalog catcher catfish
+    catwalk caution cayenne ceiling central channel charity charmer chatter checkup cheddar cheetah chemist chowder clarity clatter cleaner clearly
+    climber clothes coastal coaster cobbler cockpit codfish comment company compose compost comrade concept consult contain content cooking cookout
+    coolest correct counter courier cowbell cowgirl cracker crackle craving creator crinkle critter crochet croquet crouton cruiser crumble crumbly
+    crumpet crunchy cupcake curator currant cursive cushion custard cutlery cyclist cypress dancing darling dashing daytime dazzled decimal delight
+    dentist deposit deserve desktop dessert develop devoted dewdrop diagram diploma discuss display dogsled dogwood doormat doorway drawing dreamer
+    dresser drifter drizzle drizzly droplet drummer duchess durable dynamic earbuds eardrum earnest earring earshot eastern ecology economy educate
+    elastic elegant element elevate ellipse embrace emotion emperor empower enchant endless enlarge episode equator errands essence estuary eternal
+    exactly examine excited exclaim exhibit explain express extreme eyebrow eyelash faculty falafel fanfare farming farther fashion fastest feature
+    fertile festive fiddler fielder fifteen figment finance fireman fishing fitness fixture flannel flicker flipper florist flutist flutter foghorn
+    foliage foreign forgive fortune forward founder fragile frazzle freckle freezer freshly frisbee fulfill funfair further garland garment garnish
+    gateway gazelle gazette gearbox gelatin general genuine geology gesture getaway gherkin giggles glamour gliding glimmer glimpse glisten glowing
+    goggles gondola goodbye gorilla gourmet gradual grammar granary grandma grandpa granite granola graphic grapple grazing griddle grilled grinder
+    grizzly grocery gumball gumdrop gymnast habitat haircut hairpin halfway halibut hallway hammock handbag handful happily harness harpist headset
+    headway healing heather hectare helpful helping heroine herring hexagon hideout highest hilltop hopeful hostess hotcake however hundred hurdler
+    hydrant hydrate hygiene imagery imitate immense impress include indoors inflate initial inquire inquiry insight install instant instead involve
+    jackdaw jackets jackpot jaguars jasmine jaywalk jigsaws jogging jubilee juggler jukebox jumping jungles juniper karaoke kayaker ketchup keyhole
+    keynote kickoff kinetic knuckle kumquat ladybug landing lasagna lasting lattice laundry learner lecture legible leisure lemming leotard lettuce
+    lexicon license lioness located logbook logical longest lookout loyalty luckily luggage lullaby lyrical macrame magenta magical magnify mailbox
+    mailman majesty mallard mammals manager manatee mansion maracas mariner marquee masonry massive mastery matinee maximum meander meaning medical
+    meerkat meeting melodic mention mermaid merrily microbe migrate mileage milkman mindful minibus minimal minimum minivan miracle mittens monitor
+    monocle monsoon monthly mooring muffler musical mustang mystify narrate narwhal natural nervous network newborn nonstop noodles notable notepad
+    nothing nourish novelty nozzles numeral nursery oatmeal obelisk observe obvious oceanic octagon octopus odyssey offbeat olympic onstage opening
+    operate opinion opossum optical oration orbital orchids oregano organic origami ottoman outback outcome outdoor outline outlook outpost outward
+    ovation oversee paddock pageant painter pajamas palette paprika papyrus parable paradox paragon parasol parking parkway parsley parsnip pastime
+    pasture pathway patriot peaches peanuts peasant pendant pennant percent perform perfume perhaps petunia phoneme physics pianist piccolo picnics
+    pigment pigtail pilgrim pinball pioneer pipette pitcher planned planter plaster plateau platter playful playpen plumage plumber plywood podcast
+    pointer polygon pontoon popover popular portion postage postman posture pothole potluck pottery poultry powdery precise predict preface prelude
+    premier pretend pretzel prevent preview prickly private proceed produce product profile pronoun prosper proudly proverb pudding purpose pursuit
+    puzzled puzzles qualify quantum quartet queenly quetzal quibble quickly quietly quintet quizzes rabbits racecar radiant radical rafting rancher
+    ranking rapidly rapport ravioli reading reality realize rebound rebuild receipt receive recital recover redbird redhead redwood refresh regalia
+    regatta regular rejoice relaxed release replace replant replica reptile request require reserve resolve respond restful restore reunion reverse
+    revolve rewrite rhombus rhubarb ribbons riddles roadway roaring robotic rocking romaine rooster rosebud roundup routine rowboat royalty rubbery
+    saffron saguaro sailing sandbar sandbox sapling sardine satchel satisfy saunter sausage savanna sawdust sawmill scallop scamper scarlet scatter
+    scenery scented scholar seabird seafood seagull seaport seasick seaside seaweed segment seminar senator sequoia serious service serving session
+    settler seventy several shallot shallow shampoo sherbet sheriff shoebox shopper shorten shuffle shutter shuttle sibling sidecar silence similar
+    sincere singing sixteen skating sketchy skillet skipper skylark skyline skyward slender slumber smiling snapper sneaker snicker snoring snowman
+    snuggle society soloist somehow someone soprano soybean spaniel sparkle sparrow speaker special speckle spinach spinner sponsor spotted squeaky
+    squeeze stapler starter startup steamer stencil steward stomach storage stretch striped stripes strudel stumble stylish stylist subject sublime
+    succeed suggest sunfish sunroof supreme surfing surgeon surpass suspend sustain sweater sweeper swiftly swimmer synonym tableau tadpole taffeta
+    takeoff takeout tangelo tapioca taxicab terrain terrier textile theorem thermal thicket thimble thinker thirsty thistle thrifty toaster tonight
+    toolbox toolkit topical topping topsoil totally touring tourism tourist tracker trailer trainer transit trapeze trawler treetop trellis tribute
+    trilogy trinket triumph trolley trooper tropics trouble truffle tugboat tuition turbine twinkle twister typhoon typical ukulele unknown unravel
+    unusual upgrade upright usually utensil utility vaccine valiant variety various velvety vending veranda verdant version veteran vibrant vibrate
+    vinegar vintage violets virtual vitamin vividly voltage voyager vulture waffles walkway wallaby warning waxwing weaving website weekday wetland
+    whippet whittle willing winning wishful without witness workout wrapper wrestle wriggle wrinkle writing yodeler zealous zestful zigzags zillion
+    zoology zooming
+
+    ambition announce anteroom anything anywhere appetite approach armchair artistic assemble assembly aviation backbone backflip backhand backward
+    bakeware ballroom barbecue barefoot barnacle baseline bathrobe bathroom beautify beetroot beginner beverage bicycles birdbath birdsong blooming
+    bluebell bluebird blustery bookshop bookworm botanist brighten brightly bulletin bungalow business busybody calculus campsite capybara cardigan
+    carousel carriage cassette cautious changing charcoal charisma charming checkers checkout cheerful chestnut chickpea choosing citizens clearing
+    cleverly climbing clothing coconuts coleslaw comedian composer concerto concrete confetti consider convince coverage coworker crayfish creation
+    crossbow crossing crystals cupboard customer cylinder daffodil database daybreak dazzling decimals decipher deckhand decorate decrease definite
+    delegate designer diagonal diameter diligent diplomat director discount disguise distinct district dividend division donation doorbell doorknob
+    doorstep doughnut downhill download downpour downtown downward dramatic drumroll dumpling earmuffs educator eggplant eggshell eighteen elegance
+    eligible eloquent employee endeavor energize ensemble entrance envision epilogue equality equation espresso estimate evaluate everyday exchange
+    exciting exterior eyesight fairness faithful familiar farewell farmhand farmland farmyard feathery figurine finalist firewood fishbowl fishpond
+    flagpole flamenco flapjack flexible flippers flotilla flounder flourish flywheel folklore foosball foothill footpath footstep footwear forehead
+    forestry fortress fourteen foxglove fraction fragrant frequent frittata frosting fruitful function galoshes gazpacho geranium gigabyte giraffes
+    girlhood gleaming glossary glowworm goalpost goodness gossamer governor graceful gracious graduate granddad grandson gravelly greatest greenery
+    greeting guidance handball handbook handsome haystack hazelnut headband headline heirloom hesitate hibiscus hideaway historic holidays homeland
+    homemade homeroom hometown homeward honeydew hornbill horseman humanity hyacinth identify illusion inchworm increase industry informal innovate
+    instinct instruct interact interest interior internal interval inventor inviting irrigate islander jalapeno jamboree joyfully jubilant juggling
+    jumpsuit kayaking keepsake keychain kickball kilobyte kilogram kindness knapsack knitting ladybird lakeside laminate lamppost landlord larkspur
+    latitude laughing launcher laureate leapfrog learning levitate liberate licorice lifelong lifetime lightest likeable limerick linguini literacy
+    littlest lollipop longboat longhorn lukewarm luminary lunchbox lyricist macaroni macaroon mackerel magician magnolia mainland majestic majority
+    mandarin mandolin mangrove mariachi marinade marinate matchbox mattress maximize mealtime meatball meatloaf meditate memorial memorize merchant
+    meridian meringue metallic meteoric military minstrel misplace moccasin moderate moisture molasses mongoose monogram monorail monument moreover
+    mosquito motivate motorist mouthful movement mulberry multiple mustache mystical narrator nautical nautilus navigate newcomer newsroom nickname
+    nightcap nineteen nonsense notation novelist numerous nuthatch nutshell obedient obsidian occasion odometer official offshore omelette omnivore
+    oncoming onlooker opponent optimism optional organism organist ornament outburst outfield outgoing outreach outsider overalls overcoat overhear
+    overlook overpass overtime overture pamphlet pancakes panorama parakeet parallel pavement pavilion paycheck pentagon perceive periodic persuade
+    petition pharmacy pheasant pinecone placemat plantain platypus playlist playmate playroom playtime pleasure politely polliwog ponytail popsicle
+    porridge portable porthole portrait postpone prairies preserve previous primrose priority probably producer profound prologue property prospect
+    province pullover puncture purchase puzzling pyramids quadrant quantity quickest quilting quotient radiance radiator rational readable recorder
+    register rehearse reindeer relation relative relaxing reminder renovate reporter resident resource response retrieve reusable rhapsody rhythmic
+    rickshaw rigatoni roadside robotics romantic roommate rotation rucksack sapphire scallion scenario schooner scissors scramble scribble sculptor
+    seacoast seafarer seafront seaplane seashore seatbelt seedling selfless semester semolina sensible sentence sequence serenade serenity shamrock
+    sheepdog shelving shepherd shipmate shipment shopping shortcut shortest showboat showcase showroom siblings sidekick sidewalk sideways signpost
+    silently simplify simulate sizzling skillful skipping skydiver skylight smoothie smoothly snapshot sneakers snowbank snowfall snowplow snowshoe
+    sociable softness solitude solstice songbird songbook soothing sorcerer spacious sparkler specific specimen speeding speedway spelling spinning
+    splendid splendor spotless sprinkle sprinter spyglass squiggle stairway stallion stampede standard stirring stocking stovetop straight strainer
+    stranger streamer strength stroller stubborn studious stunning subtract suddenly suitable suitcase sunblock sunshade sunshine superior suspense
+    sweeping swimsuit swinging sycamore syllable symbolic symmetry sympathy synopsis tabletop talented tapestry teaching teaspoon teenager telegram
+    tempting tendency tentacle terrific textbook textures thankful thirteen thorough threaten timeless tiramisu titanium toboggan tomatoes tortilla
+    township toymaker tractors training tranquil transfer tricycle trillion trombone trousers truthful turnpike tutorial tweezers twenties ultimate
+    unafraid uncommon undersea unfrozen unicycle untangle upstairs valuable variable vicinity vigorous villager vineyard virtuoso visiting vitality
+    vocalist waitress waltzing wanderer wardrobe watchdog watchful waterway wellness westward whenever whiskers windsock wingspan wishbone wisteria
+    wizardry wondrous woodpile woodshed woodwind woodwork wordplay workbook wrangler yachting yearbook youngest yourself youthful zucchini
+
+    ambulance amphibian amusement animation anthology apartment appetizer armadillo artichoke asparagus assistant attention aubergine autograph
+    automatic backstage backwards badminton ballerina beachball bedspread beginning bicyclist billboard biography biologist birdhouse blackbird
+    blizzards bluegrass boardwalk bodyguard bookshelf bookstore buckwheat bumblebee buttercup butternut cafeteria calculate camcorder cameraman
+    cardboard caretaker carnation carpenter carpentry casserole catalogue celebrate celebrity celestial cellphone challenge chamomile character
+    checklist chemistry chickadee chopstick chronicle circulate classical classmate classwork cliffside clipboard clockwise cloudless clownfish
+    clubhouse colleague commander companion component concourse conductor confident connected connector consonant construct container cookbooks
+    copyright corkscrew cornbread cornfield cosmology cosmonaut counselor countless courteous crabapple craftsman cranberry croissant crosswalk
+    crossword cultivate decorator deodorant departure determine different difficult dimension directory disappear dishcloth dreamland dromedary
+    drumstick dungarees duplicate earthworm easygoing ecosystem effective efficient elevation elsewhere enchanted enchilada encounter endurance
+    energetic enjoyable enjoyment enlighten entertain escalator essential establish evolution excavator excellent excursion expansion expensive
+    expertise explorers extension fairytale farmhouse fascinate fingertip firehouse flashback flashcard flavorful flowerbed flowerpot foolproof
+    footprint footstool formation formulate fortunate fragrance framework frequency generator gentleman geologist geometric gladiolus glassware
+    goldfinch goodnight grandkids grapevine grassland gratitude gravitate greatness greetings greyhound groceries guacamole guarantee guidebook
+    guideline guitarist gymnasium hailstone hairbrush hamburger handcraft handlebar handshake handstand hardcover harmonize harvester hatchling
+    headdress headlines headstand heartbeat heartfelt hexagonal hibernate highchair highlight hilarious historian homegrown homestead honeymoon
+    hopefully hopscotch horseback houseboat housework hydrangea identical immediate improvise influence ingenious ingenuity inspector intellect
+    interpret introduce intuition inventive jackfruit jellybean kilometer lampshade landmarks languages lawnmower legendary leisurely letterbox
+    lettering librarian lifeguard lifestyle lightbulb lightness limitless limousine livestock locksmith longitude lunchroom lunchtime luxurious
+    magnesium magnetism marmalade marshland meanwhile mechanism medallion megaphone melodious memorable mesmerize messenger metronome microwave
+    midsummer migration milkshake moderator momentous monologue motorbike motorboat multitude municipal musically mythology narration narrative
+    naturally nectarine newspaper newsstand nightgown nighttime northeast northward nostalgia notebooks numerical objective observant offspring
+    operation orangutan organizer originate otherwise ourselves outrigger outskirts overboard overgrown overjoyed overnight oversized panoramic
+    paperback paperclip paragraph paramedic parchment partridge patchwork pepperoni percolate perennial performer perimeter permanent persimmon
+    petticoat physicist pictorial pinstripe pitchfork playfully playhouse plaything plentiful policeman pollinate porcelain portfolio potential
+    powerboat practical precision preschool presenter president priceless principal principle privilege procedure projector prominent pronounce
+    provolone puppeteer quickstep quizzical quotation racetrack raincloud rainmaker rainstorm rainwater readiness realistic rearrange recognize
+    recommend recording rectangle recycling reflector rehearsal reinforce remainder removable renewable represent reservoir residence resilient
+    retriever riceberry riverboat riverside sailboats saltwater sandpaper sandpiper sandstone sandstorm sassafras satisfied saxophone schoolbag
+    schoolboy scorecard scrapbook searching seasoning secretary selection sensation sensitive sentiment seventeen shoreline shortcake shortstop
+    simulator sincerely sincerity situation skydiving sleepover solitaire something sometimes sourdough spacewalk spearmint specialty spectacle
+    spectator speedboat spelunker spherical sprinkler stagehand staircase starboard stargazer statistic steadfast steamboat steamship stockpile
+    storybook strategic stringent subscribe substance succulent sugarcane suitcases sunscreen superhero superstar supervise supporter surfboard
+    symphonic tableware talkative teakettle technical technique telegraph territory testimony therapist therefore thesaurus threefold thrilling
+    tightrope timetable toadstool toothpick tornadoes touchdown trademark trainload transform translate trapezoid traveling treadmill treatment
+    treehouse triathlon trumpeter turnstile turquoise twinkling underline undertake unfolding unlimited uplifting variation vermilion viewpoint
+    visionary visualize vivacious volcanoes waistcoat wallpaper warehouse washcloth waterfowl waterline welcoming whichever whimsical whistling
+    windswept wolverine woodchuck workplace workspace yardstick youngster
+
+    background backstroke birdwatcher birthstone blackberry blackboard breadstick brightness butterfish buttermilk buttonhole calculation calculator
+    calligraphy campground candlestick cartoonist centimeter certificate challenger cheerleader cheesecake chimpanzee chinchilla circulation
+    citizenship clockmaker cloudberry cobblestone coincidence colorfully commentary commentator comparison complicated compliment composition
+    conditioner considerate contestant contribute convertible coordinator cornflower correction correspond cottontail courageous courthouse creativity
+    definition delightful department dependable description difference dinnertime discussion dishwasher downstairs downstream dragonfruit drawbridge
+    efficiency electrical electrician electronic electronics elementary embroidery enchanting enormously entertainer equestrian especially eucalyptus
+    eventually everything everywhere examination excellence excitement exhibition expectation experiment explanation expression expressive eyeglasses
+    fairground fashionable fellowship fertilizer fluorescent fluttering footbridge forgiveness forthcoming freshwater fundamental fundraiser
+    gentleness geographer geographic gingersnap girlfriend glistening goalkeeper gooseberry graduation grandchild grandparent grandstand grapefruits
+    grasshopper gymnastics hairdresser handicraft handwritten harmonious harpsichord helicopters hibernation highlighter honeysuckle horizontal
+    horseradish hospitality houseplant hovercraft huckleberry hydroplane illuminate illustrate illustrator impeccable impression impressive individual
+    industrial inflatable informative innovation innovative inquisitive insightful instruction instructor interaction interactive interpreter
+    invitation irrigation jawbreaker jellybeans journalism kettledrum kindhearted kingfisher kitchenette kookaburra landscaper lemongrass leprechaun
+    lightweight linguistics literature locomotion locomotive lumberjack mainstream manufacture marathoner marionette marketplace mastermind meadowlark
+    meaningful meditation membership merchandise microchips midfielder millennium millimeter millionaire mindfulness mineralogy miraculous mockingbird
+    monumental motivation mountaintop mozzarella multimedia nasturtium nationwide naturalist needlework neighborly newsletter nightlight nightstand
+    nonfiction noteworthy nourishment nutcracker nutritious occasional occupation orchestrate originality outdoorsman paddleboard papercraft
+    parachutist paraphrase participant participate partnership pasteboard pedestrian penmanship percentage perception percussion perfection
+    performance periodical permission persistent personality personalize persuasive pharmacist philosophy picturesque pillowcase pistachios playwright
+    pleasantly poinsettia pollination polynomial pomegranate popularity population positivity powerhouse prediction prehistoric procession production
+    productive profession proficient progression proportion prosperous protection protective protractor quesadilla quintuplet ratatouille reasonable
+    recognition recreation rectangular refreshment relaxation remarkably renovation replacement requirement reschedule researcher resilience
+    respectful rhinoceros ringleader ringmaster roadrunner rocketship roundabout salamanders saxophonist scholastic schoolbook schoolgirl schoolmate
+    schoolroom schoolwork schoolyard scientific scientists scoreboard scorekeeper screwdriver scrumptious searchlight semicircle sensational
+    sensitivity sentimental settlement shopkeeper shortbread sightseeing silhouette silversmith silverware similarity simplicity simulation sketchbook
+    smartphone snapdragon snorkeling snowboarder snowmobile somersault soundtrack specialist spellbound spontaneous standstill stargazing stationary
+    stationery statistics stegosaurus stepladder storefront storyteller straighten streamline streetlight stretching subtraction successful sufficient
+    suggestion summertime superhuman supermarket supersonic supervisor supportive surprising surrounding suspension sweatshirt sweetheart symmetrical
+    systematic tablecloth tablespoon tambourine tangerines telescopic thankfully themselves thermostat throughout thunderous tiddlywinks timekeeper
+    toothpaste tournament tranquility transformer transistor transition translation translator transplant tremendous trombonist trustworthy tumbleweed
+    typography underbrush undercover underground undertaking unforeseen university vegetarian vegetation velocities versatility volleyballs
+    warmhearted watchmaker watercolor watercress waterfront waterwheel wheelchair whiteboard wildebeest wildflower wildflowers windbreaker windowpane
+    windowsill windscreen windshield windsurfer winterberry wintergreen wonderfully wonderland woodcarving woodcutter woodworking worthwhile
+    xylophonist yellowtail yesteryear zoological
+
+    astronautics blackcurrant breathtaking butterscotch checkerboard cheerfulness choreographer choreography chrysanthemum circumference
+    congratulation contribution encouragement enthusiastic environmental experimental freestanding friendliness globetrotter granddaughter
+    grandparents handkerchief heartwarming hippopotamus instrumental intellectual intelligence intermission introduction investigation investigator
+    lighthearted mathematical mathematician measurements metamorphosis meteorologist mountainside multicolored nevertheless oceanographer oceanography
+    opportunities participation pediatrician percussionist perpendicular philharmonic preparations productivity pronunciation pumpernickel
+    quadrilateral receptionist recommendation representative responsibility revolutionary rhododendron satisfaction schoolteacher shuffleboard
+    skateboarder spokesperson sportsmanship storytelling strawberries surprisingly synchronized technological technologist thoughtfulness thundercloud
+    traditionally unmistakable velociraptor ventriloquist veterinarian wholehearted
   `);
 
   const NAMES = list(`Ada Alex Amy Ana Anna Asia Ben Bella Bob Cara Chad China Clara Cody Cuba Dan Dana Dora Earth Eli Ella Emma
@@ -240,7 +480,42 @@ Reload, relax, repeat.
 Bring 6 maps, 2 ropes, and tea.
 Ask Mia: she knows the way.
 Low fuel? Use the reserve tank.
-The final asteroid is here!`.split('\n');
+The final asteroid is here!
+Who left a sock in space?
+Mind the gap, tiny rock!
+My robot loves pizza & jazz.
+Please feed the space cat.
+Hot soup at 7:30, OK?
+Beep! You have 3 messages.
+Wow, that was close!
+Open door #4, please.
+Penguins can't fly, but you can.
+Let's go home by moonlight.
+Did you hear that crack?
+Add 2 spoons of stardust.
+Polar bears say: "Hello!"
+Frost on the window: -40 C.
+Save 50% of the hot cocoa.
+Under 10 seconds to go...
+Radio check: 1, 2, 3!
+Nice shot! Do it again?
+Your scarf is on fire... Joke!
+Try the blue key (not the red).
+The sun will be back soon.
+E-mail the Moon + say hi.
+Dance first, think later!
+Room 101 is full of snow.
+Up, up, and away we go!
+Eleven stars = one wish.
+Just 1 more; you're so close!
+Ice cream? Yes, 2 scoops!
+Zero mistakes? Amazing!
+Fix the engine @ Dock 5.
+Now breathe in... and out.
+Every ending is a new start.
+Listen: the ice is singing.
+Victory tastes like mango!
+Knock, knock! Who's there?`.split('\n');
 
   // ---------- Generators: each takes a context {r} (random 0..1) and gives one text ----------
 
@@ -277,10 +552,11 @@ The final asteroid is here!`.split('\n');
   const twoWords = r => pick(r, ADJ) + ' ' + pick(r, NOUN);
   const punctuate = map(words(4, 7), (w, r) => (r() < 0.4 ? cap(w) : w) + pick(r, '.,!?'));
 
-  const mixedCase = map(words(5, 8), (w, r) => {
+  const zigzag = (w, r) => {
     const odd = r() < 0.5 ? 1 : 0;
     return [...w].map((c, i) => (i % 2 === odd ? c.toUpperCase() : c)).join('');
-  });
+  };
+  const mixedCase = map(words(5, 8), zigzag);
   const year = r => String(int(r, 1900, 2099));
   const date = r => int(r, 1, 12) + '/' + int(r, 1, 28);
   const fullDate = r => int(r, 2000, 2099) + '-' + pad2(int(r, 1, 12)) + '-' + pad2(int(r, 1, 28));
@@ -335,7 +611,7 @@ The final asteroid is here!`.split('\n');
   const L = (name, teaches, tip, gen, wpm, count, max, fall) => ({ name, teaches, tip, gen, wpm, count, max, fall, boss: null });
 
   const table = [
-    ['easy', 'Easy', 'First Light Coast', { name: 'Big Pebble', phrases: 5 }, [
+    ['easy', 'Easy', 'First Light Coast', { name: 'Old One-Eye', phrases: 5 }, [
       L('First Spark', 'Home keys: a s d f and j k l', 'Rest your fingers on A S D F and J K L. Feel the small bumps on F and J.', any(from(HOME_DRILLS), from(HOME_TINY)), 7, 10, 1, 24),
       L('Calm Shore', 'Home row words', 'After each key, bring your finger back to its home key.', from(HOME_WORDS), 8, 11, 1, 23.5),
       L('High Tide', 'Top row words', 'Reach up with one finger. Keep the other fingers at home.', from(TOP_WORDS), 9, 12, 2, 23),
@@ -346,7 +622,7 @@ The final asteroid is here!`.split('\n');
       L('Star Count', 'Numbers 0 to 9', 'Use the same finger for a number as for the letters below it.', oneTwoDigits, 14, 17, 3, 19),
       L('Beach Patrol', 'Words and numbers', 'Go slowly and get it right. Speed comes later.', any(words(3, 5), words(3, 5), oneTwoDigits), 16, 18, 3, 18),
       L('Dawn Breaker', 'Everything so far', 'Breathe out, relax your shoulders, and keep a steady beat.', easyMix, 18, 20, 3, 17)]],
-    ['medium', 'Medium', 'Red Mesa', { name: 'The Iron Boulder', phrases: 6 }, [
+    ['medium', 'Medium', 'Red Mesa', { name: 'Hornhead', phrases: 6 }, [
       L('Dust Trail', 'Words with 5 or 6 letters', 'Read the whole word first, then type it.', words(5, 6), 18, 16, 2, 18),
       L('Canyon Run', 'Words with 5 to 7 letters', 'Press the keys lightly. Soft fingers move faster.', words(5, 7), 20, 17, 2, 17.5),
       L('Mesa Watch', 'Words that start with a capital', 'Let go of Shift before you type the second letter.', map(words(4, 7), cap), 21, 18, 2, 17),
@@ -357,7 +633,7 @@ The final asteroid is here!`.split('\n');
       L('Echo Point', 'Words with . , ! and ?', 'Use your right ring finger for the . key. Press Shift + 1 for "!".', punctuate, 29, 23, 4, 14.5),
       L('Red Storm', 'A mix of all Medium skills', 'If you miss a key, stay calm and look at the next letter.', mediumMix, 30, 25, 4, 14.2),
       L('Mesa Falls', 'Everything in Medium', 'Try to keep the same speed from the first letter to the last.', mediumMix, 32, 26, 4, 14)]],
-    ['hard', 'Hard', 'Storm City', { name: 'The Thunderhead', phrases: 7 }, [
+    ['hard', 'Hard', 'Storm City', { name: 'The Rust Machine', phrases: 7 }, [
       L('Skyline', 'Words with 7 or 8 letters', 'Split a long word into small parts, like rain-bow.', words(7, 8), 30, 20, 3, 15),
       L('Neon Bridge', 'Two words with a space', 'Tap the space bar with your thumb.', twoWords, 32, 21, 3, 14.7),
       L("Don't Blink", "Short forms, like don't", "Your right little finger types the ' key.", contraction, 34, 22, 3, 14.4),
@@ -403,18 +679,23 @@ The final asteroid is here!`.split('\n');
     return sum / text.length;
   }
 
-  function next(sector, level, opts = {}) {
-    const { avoid = new Set(), recent = [], weak = {}, progress = 0.5, rng = Math.random } = opts;
-    const gen = gens[sector][level], used = new Set(recent);
-    const good = [];
+  // Up to `want` new texts whose first letter is free. `repeat` is a free one that was used lately.
+  function draw(gen, avoid, recent, rng, want, tries = 20000) {
+    const used = new Set(recent), good = [];
     let repeat, last;
     // Rare first letters can need many tries; normal play needs only 4 to 10.
-    for (let i = 0; i < 20000 && good.length < 4; i++) {
+    for (let i = 0; i < tries && good.length < want; i++) {
       last = gen(rng);
       if (avoid.has(last[0].toLowerCase())) continue;
       if (used.has(last)) repeat = repeat || last; else good.push(last);
       if (i > 300 && good.length) break;
     }
+    return { good, repeat, last };
+  }
+
+  function next(sector, level, opts = {}) {
+    const { avoid = new Set(), recent = [], weak = {}, progress = 0.5, rng = Math.random } = opts;
+    const { good, repeat, last } = draw(gens[sector][level], avoid, recent, rng, 4);
     if (!good.length) return repeat || last;
     const helpWeak = rng() < 0.6 ? 3 : 0;
     const longest = Math.max(...good.map(t => t.length));
@@ -428,13 +709,109 @@ The final asteroid is here!`.split('\n');
 
   const effort = t => [...t].reduce((n, c) => n + (/[a-z ]/.test(c) ? 1 : 1.7), 0);
 
+  // The last phrases of each sector, so the next boss brings new ones.
+  const lastPhrases = [[], [], [], []];
   function bossPhrases(sector, rng = Math.random) {
-    const n = sectors[sector].levels[9].boss.phrases, out = new Set();
-    while (out.size < n) out.add(bossGen[sector](rng));
+    const n = sectors[sector].levels[9].boss.phrases, out = new Set(), old = lastPhrases[sector];
+    for (let i = 0; out.size < n; i++) { const p = bossGen[sector](rng); if (i > 2000 || !old.includes(p)) out.add(p); }
+    lastPhrases[sector] = [...old, ...out].slice(-32);
     return [...out].sort((a, b) => effort(a) - effort(b));
   }
 
-  const Content = { sectors, next, bossPhrases, words: WORDS };
+  // ---------- Practice: texts full of the keys the player asked for ----------
+
+  const PAIRS = { '(': '()', ')': '()', '[': '[]', ']': '[]', '{': '{}', '}': '{}', '<': '<>', '>': '<>', '"': '""' };
+  const BEFORE = '#@$&~^\\|'; // these signs come before a word, the others after it
+  const short36 = words(3, 6), spaced = clean(r => { let t; do t = twoWords(r); while (t.length > 12); return t; });
+
+  // The words with the biggest share of the keys, best first, only the good ones.
+  function richest(pool, has, long) {
+    const scored = pool.map(w => [w, [...w].filter(c => has.has(c)).length / w.length + long * Math.min(w.length, 8)]);
+    return scored.sort((a, b) => b[1] - a[1]).slice(0, 40).map(x => x[0]);
+  }
+
+  function practice(opts) {
+    const o = opts || {}, avoid = new Set(o.avoid || []), recent = [...(o.recent || [])], rng = o.rng || Math.random;
+    const progress = Number.isFinite(o.progress) ? o.progress : 0.5, early = progress < 0.3;
+    const keys = [...new Set(o.keys || [])].filter(k => /^[ -~]$/.test(k));
+    const has = new Set(keys), digitKeys = keys.filter(k => /\d/.test(k));
+    const free = w => !avoid.has(w[0].toLowerCase()) && !recent.includes(w);
+    const some = a => (a.length ? pick(rng, a) : null);
+
+    // One text for key k, or null.
+    function forKey(k) {
+      if (early && k !== ' ' && rng() < 0.35) {
+        const o2 = pick(rng, [...keys, ...'fjdk'].filter(c => c !== k && c !== ' '));
+        const t = pick(rng, [k + o2 + k, o2 + k + o2, k + k + o2, k + o2 + k + o2]);
+        return BAD.test(t) ? null : t;
+      }
+      if (k === ' ') return spaced(rng);
+      if (/[a-z]/.test(k)) {
+        const pool = WORDS.filter(w => w.includes(k) && w.length <= 12 && free(w)), easy = early ? pool.filter(w => w.length <= 5) : [];
+        return some(richest(easy.length ? easy : pool, has, 0.04 * progress));
+      }
+      if (/[A-Z]/.test(k)) {
+        const low = k.toLowerCase(), names = [...NAMES, ...WORDS.filter(w => w[0] === low && w.length <= (early ? 6 : 10)).map(cap)].filter(w => w[0] === k && free(w));
+        // The first letter is taken by another rock: the capital goes inside a word in capitals.
+        return some(names) || some(WORDS.filter(w => w.includes(low) && w.length <= 7).map(w => w.toUpperCase()).filter(free));
+      }
+      if (/\d/.test(k)) {
+        const a = [k, ...Array.from({ length: int(rng, 1, 3) }, () => (rng() < 0.7 ? pick(rng, digitKeys) : String(int(rng, 0, 9))))];
+        for (let i = a.length - 1; i > 0; i--) { const j = int(rng, 0, i); [a[i], a[j]] = [a[j], a[i]]; }
+        const t = rng() < 0.5 ? a.join('') : short36(rng) + a.slice(0, 2).join('');
+        return t.includes(k) && !BAD.test(t) ? t : null;
+      }
+      if (k === "'") return some(CONTRACTIONS);
+      if (k === '-' && rng() < 0.7) return some(HYPHENATED.filter(w => w.length <= 12));
+      const w = short36(rng), p = PAIRS[k];
+      // Another rock may start with this sign already: then the sign goes last.
+      if (avoid.has(p ? p[0] : k)) return w + (p || k);
+      return p ? p[0] + w + p[1] : BEFORE.includes(k) ? k + w : w + k;
+    }
+
+    let repeat;
+    for (let i = 0; keys.length && i < 60; i++) {
+      const t = forKey(pick(rng, keys));
+      if (!t || avoid.has(t[0].toLowerCase())) continue;
+      if (!recent.includes(t)) return t;
+      repeat = repeat || t;
+    }
+    if (repeat) return repeat;
+    const { good, repeat: again, last } = draw(words(3, 7), avoid, recent, rng, 1, 3000);
+    return good[0] || again || last;
+  }
+
+  // ---------- Minions: 3 to 5 characters in the style of the sector ----------
+
+  const w35 = words(3, 5), w34 = words(3, 4), dig1 = r => String(int(r, 1, 9));
+  const zig45 = map(words(4, 5), zigzag);
+  const wordDigit = map(w34, (w, r) => w + dig1(r));
+  const small = [
+    w35,
+    any(w35, w35, map(w35, cap), digits(3, 4), wordDigit),
+    any(zig45, wordDigit, map(w35, cap), map(w35, w => w.toUpperCase()), clean(r => chars(r, RND_LETTERS.toUpperCase(), int(r, 1, 2)) + '-' + chars(r, RND_DIGITS, int(r, 1, 2))), time),
+    any(map(w34, (w, r) => w + pick(r, '!?*#%_')), map(w34, (w, r) => pick(r, '#@$*_&') + w), r => '$' + digits(2, 3)(r), r => digits(2, 2)(r) + '%',
+      r => { const a = int(r, 1, 4), b = int(r, 1, 5); return `${a}+${b}=${a + b}`; },
+      clean(r => chars(r, RND_LETTERS, 2) + pick(r, RND_LETTERS).toUpperCase() + pick(r, RND_DIGITS) + pick(r, RND_SYMBOLS)), zig45),
+  ];
+  function minion(sectorIndex, opts) {
+    const o = opts || {}, s = Math.min(3, Math.max(0, Math.floor(sectorIndex) || 0));
+    const { good, repeat, last } = draw(small[s], new Set(o.avoid || []), [...(o.recent || [])], o.rng || Math.random, 1, 4000);
+    return good[0] || repeat || last;
+  }
+
+  // ---------- Story ----------
+
+  // Two sentences when a sector opens for the first time.
+  const story = [
+    ['Rocks are falling on the quiet beach, and the gulls are very upset about their lunch.', 'Type the words you see, and your plasma cannon will turn the rocks into shiny dust.'],
+    ['Welcome to Red Mesa, where the sand is warm and the camels are never in a hurry.', 'The rocks are bigger here, so take a deep breath and watch for capital letters.'],
+    ['It always rains in Storm City, but the lights are pretty and the noodles are great.', 'The rocks like to hide in the clouds, so keep your eyes open and your socks dry.'],
+    ['Far in the north, the moon has covered the sun, and even the snowmen wear scarves.', 'Only the best typists come this far, so warm up your fingers and bring back the light.'],
+  ];
+  const ending = ['The last rock is gone, the sun is back, and the whole planet is dancing in its pajamas.', 'You did it with only ten fingers, so give each one a big thank you!'];
+
+  const Content = { sectors, next, bossPhrases, practice, minion, story, ending, words: WORDS };
   if (typeof window !== 'undefined') window.Content = Content;
   if (typeof module !== 'undefined') module.exports = Content;
 })();
