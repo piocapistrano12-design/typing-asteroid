@@ -10,7 +10,7 @@ const stars = n => [1, 2, 3].map(i => STAR.replace('CLS', i <= n ? 'on' : '')).j
 const S = Content.sectors, SHIELD = 5, FONT = '"HyperMono",Consolas,Menlo,monospace';
 for (const s of S) for (const L of s.levels) L.count = Math.round(L.count * 1.35);
 for (const [s, l] of [[0, 6], [0, 7], [1, 4]]) S[s].levels[l].count = Math.round(S[s].levels[l].count * 1.4); // single letters go by fast // long levels, about 1 to 3 minutes each
-const app = $('app'), stage = $('stage'), cv = $('cv'), ctx = cv.getContext('2d');
+const app = $('app'), stage = $('stage'), cv = $('cv'), ctx = cv.getContext('2d', { alpha: false });
 const touch = matchMedia('(hover:none) and (pointer:coarse)').matches;
 
 /* ---------- saved progress: this browser, plus the player's private cloud copy when signed in ---------- */
@@ -95,7 +95,7 @@ function place() {
   } else sceneH = H;
 }
 let cardAt = -1e4, headFree = 0;
-let sharp = 2, slowMs = 0, slowN = 0; // picture sharpness, lowered on slow computers
+let sharp = 2, slowMs = 0, slowN = 0, before = null, settled = false; // picture sharpness, lowered on slow computers only while that makes the game faster
 let sceneH = 600, headY = 200;
 new ResizeObserver(resize).observe(stage);
 
@@ -923,12 +923,18 @@ function draw() {
   if (run?.slow) { ctx.globalAlpha = Math.min(.16, run.slow * .1); ctx.fillStyle = '#bfe9ff'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   if (veil > .01) { ctx.globalAlpha = veil; ctx.fillStyle = Art.palette[scene].ink; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
 }
+function tuneSharpness(avg) {
+  if (settled) return;
+  if (before && avg > before.avg * .87) { sharp = before.dpr; settled = true; resize(); return; } // no faster, so keep the sharp picture
+  before = null;
+  if (avg > 24 && dpr > .75) { before = { avg, dpr }; sharp = Math.max(.75, dpr - .5); resize(); }
+}
 function frame(now) {
   requestAnimationFrame(frame);
   const ms = now - last, dt = clamp(ms / 1000 || 0, 0, .05); last = now;
   if (screen === 'play' && ms < 200) {
     slowMs += ms;
-    if (++slowN === 90) { if (slowMs / slowN > 24 && dpr > .75) { sharp = Math.max(.75, dpr - .5); resize(); } slowMs = slowN = 0; }
+    if (++slowN === 90) { tuneSharpness(slowMs / slowN); slowMs = slowN = 0; }
   }
   step(dt); draw();
 }
